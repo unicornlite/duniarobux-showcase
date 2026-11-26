@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuniaRobux - Top Up Robux Otomatis 24/7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/webp" href="assets/banner.webp">
+</head>
+<body>
+  <div class="bg-grid-glow"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <div class="brand-hexagon">
+          <span class="hex-r">R$</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Dunia<span class="text-accent">Robux</span></span>
+          <span class="brand-badge">Sistem Gamepass 24/7</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#simulator" class="nav-link">Kalkulator</a>
+        <a href="#tutorial" class="nav-link">Tutorial Gamepass</a>
+        <a href="#stats" class="nav-link">Statistik</a>
+      </nav>
+      <div class="nav-action">
+        <a href="#simulator" class="btn btn-primary-sm">Order Sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Marquee / Ticker -->
+  <div class="live-ticker-wrap">
+    <div class="live-ticker-badge">
+      <span class="live-dot"></span> LIVE TRANSAKSI
+    </div>
+    <div class="marquee-track" id="marqueeTrack">
+      <span class="marquee-item">⚡ Akun <b>B***z</b> baru saja membeli <b>1,000 R$</b></span>
+      <span class="marquee-item">⚡ Akun <b>R***n</b> baru saja membeli <b>500 R$</b></span>
+      <span class="marquee-item">⚡ Akun <b>K***a</b> baru saja membeli <b>2,000 R$</b></span>
+      <span class="marquee-item">⚡ Akun <b>X***9</b> baru saja membeli <b>10,000 R$</b></span>
+      <span class="marquee-item">⚡ Akun <b>D***y</b> baru saja membeli <b>250 R$</b></span>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-banner-card">
+        <img src="assets/banner.webp" alt="DuniaRobux Banner Top Up 24/7" class="hero-banner-img" onerror="this.src='assets/banner.png'">
+        <div class="hero-overlay">
+          <div class="hero-badge">
+            <span>⚡</span> PENGIRIMAN OTOMATIS TERCAPAT
+          </div>
+          <h1 class="hero-title">Top Up Robux Otomatis 24/7</h1>
+          <p class="hero-subtitle">
+            Dapatkan Robux resmi bergaransi melalui sistem Gamepass Roblox. Tanpa login akun, 100% aman anti banned, dengan QRIS Instant Auto-Check!
+          </p>
+          <div class="hero-actions">
+            <a href="#simulator" class="btn btn-accent btn-lg glow-shadow">
+              <span>Mulai Order Robux</span>
+              <span>→</span>
+            </a>
+            <a href="#tutorial" class="btn btn-outline btn-lg">
+              <span>Cara Buat Gamepass</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature / Stats Bar -->
+      <div class="stats-bar" id="stats">
+        <div class="stat-item">
+          <div class="stat-icon-wrap emerald"><span>🏷️</span></div>
+          <div class="stat-content">
+            <span class="stat-value">Rate Rp 110 - 125</span>
+            <span class="stat-label">Termurah & Bersahabat</span>
+          </div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon-wrap ruby"><span>⚡</span></div>
+          <div class="stat-content">
+            <span class="stat-value">1 - 5 Menit</span>
+            <span class="stat-label">Proses Otomatis Kilat</span>
+          </div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon-wrap gold"><span>🛡️</span></div>
+          <div class="stat-content">
+            <span class="stat-value">100% Legal & Safe</span>
+            <span class="stat-label">Tanpa Password Akun</span>
+          </div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon-wrap cyan"><span>💳</span></div>
+          <div class="stat-content">
+            <span class="stat-value">QRIS Instant</span>
+            <span class="stat-label">BCA, DANA, GoPay, OVO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Robux Order Simulator Section -->
+  <section class="simulator-section" id="simulator">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">SIMULATOR ORDER LIVE</span>
+        <h2 class="section-title">Pilih Robux & Hitung Gamepass</h2>
+        <p class="section-desc">Kalkulator otomatis menghitung nilai rupiah dan harga Gamepass yang harus kamu pasang di Roblox Creator Hub.</p>
+      </div>
+
+      <div class="simulator-grid">
+        <!-- Left: Form & Settings -->
+        <div class="sim-card card-form">
+          <!-- Step 1: Username Roblox -->
+          <div class="sim-step">
+            <div class="step-header">
+              <span class="step-num">1</span>
+              <div>
+                <h3 class="step-title">Masukkan Username Roblox</h3>
+                <p class="step-sub">Avatar akan dicek secara visual, tanpa butuh kata sandi</p>
+              </div>
+            </div>
+
+            <div class="username-input-group">
+              <div class="input-wrapper">
+                <span class="input-prefix">@</span>
+                <input type="text" id="robloxUsername" placeholder="Contoh: Builderman" value="RobloxGamerID">
+              </div>
+              <button type="button" id="btnCheckUser" class="btn btn-secondary">
+                <span>Cek Akun</span>
+              </button>
+            </div>
+
+            <!-- Avatar Preview Box -->
+            <div class="avatar-preview-box" id="avatarBox">
+              <div class="avatar-img-wrap">
+                <img id="avatarImage" src="https://images.rbxcdn.com/2642ec07fe5c56d78ae8ea9c815ec66c.png" alt="Roblox Avatar">
+                <span class="avatar-verified-badge">✓</span>
+              </div>
+              <div class="avatar-info">
+                <div class="avatar-user-name" id="displayUsername">RobloxGamerID</div>
+                <div class="avatar-status">
+                  <span class="status-indicator"></span> Akun Siap Menerima Robux via Gamepass
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Robux Packages & Slider -->
+          <div class="sim-step">
+            <div class="step-header">
+              <span class="step-num">2</span>
+              <div>
+                <h3 class="step-title">Pilih Nominal Robux</h3>
+                <p class="step-sub">Pilih paket instan atau geser slider bebas</p>
+              </div>
+            </div>
+
+            <div class="package-grid" id="packageGrid">
+              <button type="button" class="package-btn" data-robux="100">
+                <span class="pkg-icon">💎</span>
+                <span class="pkg-amount">100 R$</span>
+                <span class="pkg-popular">Hemat</span>
+              </button>
+              <button type="button" class="package-btn" data-robux="250">
+                <span class="pkg-icon">💎</span>
+                <span class="pkg-amount">250 R$</span>
+              </button>
+              <button type="button" class="package-btn active" data-robux="500">
+                <span class="pkg-icon">💎</span>
+                <span class="pkg-amount">500 R$</span>
+                <span class="pkg-badge">Populer</span>
+              </button>
+              <button type="button" class="package-btn" data-robux="1000">
+                <span class="pkg-icon">👑</span>
+                <span class="pkg-amount">1,000 R$</span>
+                <span class="pkg-badge gold">Best Deal</span>
+              </button>
+              <button type="button" class="package-btn" data-robux="2000">
+                <span class="pkg-icon">👑</span>
+                <span class="pkg-amount">2,000 R$</span>
+              </button>
+              <button type="button" class="package-btn" data-robux="5000">
+                <span class="pkg-icon">🔥</span>
+                <span class="pkg-amount">5,000 R$</span>
+                <span class="pkg-badge ruby">Super Pack</span>
+              </button>
+            </div>
+
+            <div class="slider-wrapper">
+              <div class="slider-labels">
+                <span class="label-title">Custom Robux Slider:</span>
+                <span class="slider-counter" id="sliderValue">500 R$</span>
+              </div>
+              <input type="range" id="robuxSlider" min="50" max="10000" step="50" value="500" class="custom-range">
+              <div class="slider-limits">
+                <span>Min: 50 R$</span>
+                <span>Max: 10,000 R$</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Realtime Calculation & Checkout Card -->
+        <div class="sim-card card-calc">
+          <div class="calc-header">
+            <div>
+              <span class="calc-badge">Rincian Kalkulasi Gamepass</span>
+              <h3 class="calc-headline">Total Pembayaran & Pajak</h3>
+            </div>
+            <div class="rate-tag">Rate: <b id="currentRate">Rp 118</b> / R$</div>
+          </div>
+
+          <div class="calc-body">
+            <div class="calc-box-highlight">
+              <div class="box-col">
+                <span class="box-label">Robux Bersih Diterima</span>
+                <span class="box-val text-emerald" id="calcRobuxNet">500 R$</span>
+              </div>
+              <div class="box-symbol">+</div>
+              <div class="box-col">
+                <span class="box-label">Bonus Event</span>
+                <span class="box-val text-gold" id="calcBonus">15 R$</span>
+              </div>
+            </div>
+
+            <!-- Tax info -->
+            <div class="tax-info-card">
+              <div class="tax-header">
+                <span>💡</span>
+                <span class="tax-title">Pajak Gamepass Roblox (30% Tax)</span>
+              </div>
+              <p class="tax-desc">
+                Roblox memotong 30% dari penjualan gamepass. Agar kamu menerima <b><span id="taxTargetRobux">500</span> R$</b> bersih, pasang harga gamepass kamu sebesar:
+              </p>
+              <div class="gamepass-set-box">
+                <div class="gamepass-set-label">SET HARGA GAMEPASS KAMU:</div>
+                <div class="gamepass-set-val">
+                  <span id="calcGamepassPrice">715</span>
+                  <span class="gp-symbol">R$</span>
+                </div>
+                <button type="button" class="btn-copy-sm" id="btnCopyGamepassPrice">
+                  📋 Salin Nilai
+                </button>
+              </div>
+              <div class="tax-formula">
+                Formula: Target Robux ÷ 0.70 (DuniaRobux bayar penuh Gamepass kamu)
+              </div>
+            </div>
+
+            <!-- Summary Rows -->
+            <div class="summary-rows">
+              <div class="sum-row">
+                <span>Robux Order</span>
+                <span class="font-mono" id="sumRobux">500 R$</span>
+              </div>
+              <div class="sum-row">
+                <span>Rate Per Robux</span>
+                <span class="font-mono" id="sumRate">Rp 118</span>
+              </div>
+              <div class="sum-row">
+                <span>Diskon Promo Harian</span>
+                <span class="font-mono text-emerald" id="sumDiscount">- Rp 2,500</span>
+              </div>
+              <div class="sum-row total-row">
+                <span>Total Rupiah:</span>
+                <span class="font-mono text-accent" id="sumTotalRp">Rp 56,500</span>
+              </div>
+            </div>
+
+            <!-- Action Checkout -->
+            <button type="button" class="btn btn-checkout btn-block glow-ruby" id="btnCheckout">
+              <span>💳 Bayar Sekarang via QRIS</span>
+              <span class="checkout-price" id="checkoutBtnPrice">Rp 56,500</span>
+            </button>
+            <p class="checkout-guarantee">
+              🔒 Garansi 100% uang kembali jika Robux gagal terkirim dalam 15 menit
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Guide Section -->
+  <section class="guide-section" id="tutorial">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">PANDUAN PEMULA</span>
+        <h2 class="section-title">3 Langkah Mudah Cara Order via Gamepass</h2>
+        <p class="section-desc">Tanpa password, tanpa resiko akun terkena hack. 100% legal lewat Roblox Creator Hub.</p>
+      </div>
+
+      <div class="guide-steps-grid">
+        <div class="guide-card">
+          <div class="guide-card-header">
+            <span class="guide-step-badge">LANGKAH 01</span>
+            <span class="guide-time">1 Menit</span>
+          </div>
+          <div class="guide-body">
+            <div class="guide-icon">🌐</div>
+            <h3 class="guide-card-title">Buka Roblox Creator Hub</h3>
+            <p class="guide-card-desc">
+              Masuk ke <b>create.roblox.com</b> > <b>Creations</b> > pilih Place milikmu > klik menu <b>Passes</b> lalu buat Gamepass baru.
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-card active-guide">
+          <div class="guide-card-header">
+            <span class="guide-step-badge">LANGKAH 02</span>
+            <span class="guide-time">30 Detik</span>
+          </div>
+          <div class="guide-body">
+            <div class="guide-icon">⚙️</div>
+            <h3 class="guide-card-title">Atur Harga (Set Price)</h3>
+            <p class="guide-card-desc">
+              Buka menu <b>Sales</b> pada Gamepass, aktifkan <b>Item for Sale</b>, dan masukkan angka yang tertera di kalkulator.
+            </p>
+            <div class="guide-mini-calc">
+              <span>Target: <b id="guideRobuxVal">500 R$</b></span>
+              <span>➔</span>
+              <span>Set Harga: <b class="text-gold" id="guideGpVal">715 R$</b></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-card">
+          <div class="guide-card-header">
+            <span class="guide-step-badge">LANGKAH 03</span>
+            <span class="guide-time">Instant</span>
+          </div>
+          <div class="guide-body">
+            <div class="guide-icon">🚀</div>
+            <h3 class="guide-card-title">Bayar QRIS & Bot Membeli</h3>
+            <p class="guide-card-desc">
+              Selesaikan pembayaran. Bot DuniaRobux akan langsung memindai inventory kamu dan membeli Gamepass dalam 1-5 menit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal QRIS Pembayaran -->
+  <div class="modal-backdrop" id="qrisModal">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="btnCloseModal">✕</button>
+
+      <div class="modal-step" id="modalStepPay">
+        <div class="modal-header">
+          <div class="modal-badge-status">
+            <span class="pulsing-circle"></span> MENUNGGU PEMBAYARAN
+          </div>
+          <h3 class="modal-title">Scan QRIS Untuk Bayar</h3>
+          <p class="modal-subtitle">Support BCA, DANA, GoPay, OVO, ShopeePay, dan seluruh M-Banking</p>
+        </div>
+
+        <div class="qris-card-wrap">
+          <div class="qris-merchant-info">
+            <span class="merchant-name">DUNIA ROBUX AUTO PAY</span>
+            <span class="merchant-tag">NMID: ID102938475618</span>
+          </div>
+
+          <div class="qris-image-box">
+            <svg viewBox="0 0 200 200" width="180" height="180">
+              <rect width="200" height="200" fill="#ffffff" rx="8"/>
+              <rect x="20" y="20" width="45" height="45" fill="#0f172a" rx="4"/>
+              <rect x="27" y="27" width="31" height="31" fill="#ffffff" rx="2"/>
+              <rect x="34" y="34" width="17" height="17" fill="#0f172a" rx="2"/>
+              <rect x="135" y="20" width="45" height="45" fill="#0f172a" rx="4"/>
+              <rect x="142" y="27" width="31" height="31" fill="#ffffff" rx="2"/>
+              <rect x="149" y="34" width="17" height="17" fill="#0f172a" rx="2"/>
+              <rect x="20" y="135" width="45" height="45" fill="#0f172a" rx="4"/>
+              <rect x="27" y="142" width="31" height="31" fill="#ffffff" rx="2"/>
+              <rect x="34" y="149" width="17" height="17" fill="#0f172a" rx="2"/>
+              <rect x="75" y="20" width="15" height="15" fill="#0f172a"/>
+              <rect x="100" y="20" width="20" height="15" fill="#e11d48"/>
+              <rect x="75" y="50" width="40" height="15" fill="#0f172a"/>
+              <rect x="20" y="80" width="40" height="15" fill="#0f172a"/>
+              <rect x="75" y="80" width="30" height="15" fill="#10b981"/>
+              <rect x="120" y="80" width="50" height="15" fill="#0f172a"/>
+              <rect x="30" y="110" width="50" height="15" fill="#0f172a"/>
+              <rect x="90" y="110" width="25" height="15" fill="#e11d48"/>
+              <rect x="130" y="110" width="45" height="15" fill="#10b981"/>
+              <rect x="75" y="140" width="35" height="15" fill="#0f172a"/>
+              <rect x="120" y="140" width="55" height="15" fill="#0f172a"/>
+              <rect x="75" y="165" width="20" height="15" fill="#e11d48"/>
+              <rect x="110" y="165" width="65" height="15" fill="#10b981"/>
+            </svg>
+            <div class="qris-watermark">QRIS STANDAR BI</div>
+          </div>
+
+          <div class="qris-timer-box">
+            <span>Waktu pembayaran:</span>
+            <div class="qris-countdown" id="qrisCountdown">14:59</div>
+          </div>
+        </div>
+
+        <div class="modal-bill-details">
+          <div class="m-row">
+            <span>Target Username:</span>
+            <b id="modalTargetUser">RobloxGamerID</b>
+          </div>
+          <div class="m-row">
+            <span>Robux Dibeli:</span>
+            <b class="text-emerald" id="modalRobuxAmount">500 R$</b>
+          </div>
+          <div class="m-row">
+            <span>Gamepass Di-setting:</span>
+            <b class="text-gold" id="modalGamepassSet">715 R$</b>
+          </div>
+          <div class="m-row m-total">
+            <span>Total Bayar:</span>
+            <span class="m-price" id="modalTotalPay">Rp 56,500</span>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-simulate-success btn-block" id="btnSimulatePay">
+            ⚡ Simulasi: Sudah Membayar (Auto Check)
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-step" id="modalStepSuccess" style="display: none;">
+        <div class="success-animation">
+          <div class="checkmark-circle">✓</div>
+        </div>
+        <h3 class="modal-title text-center text-emerald">Pembayaran Terverifikasi!</h3>
+        <p class="modal-subtitle text-center">
+          Sistem bot DuniaRobux telah memproses pembelian Gamepass kamu di Roblox.
+        </p>
+
+        <div class="order-receipt-card">
+          <div class="receipt-header">
+            <span>ORDER #DRX-882910</span>
+            <span class="badge-status-green">SUKSES DIBELI BOT</span>
+          </div>
+          <div class="receipt-body">
+            <div class="receipt-row">
+              <span>Penerima:</span>
+              <span id="rcpUser">RobloxGamerID</span>
+            </div>
+            <div class="receipt-row">
+              <span>Nominal Bersih:</span>
+              <span class="text-emerald" id="rcpRobux">500 R$</span>
+            </div>
+            <div class="receipt-row">
+              <span>Status Roblox:</span>
+              <span class="text-gold">Pending Robux (3-5 Hari)</span>
+            </div>
+            <div class="receipt-row">
+              <span>Gamepass Price:</span>
+              <span id="rcpGpPrice">715 R$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary btn-block" id="btnFinishOrder">
+            Tutup & Selesai
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <div class="brand-hexagon"><span class="hex-r">R$</span></div>
+          <div class="brand-text">
+            <span class="brand-name">Dunia<span class="text-accent">Robux</span></span>
+            <span class="brand-badge">Official Store 2026</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Platform top up Robux otomatis 24 jam dengan sistem Gamepass legal, aman & anti banned di Indonesia.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
